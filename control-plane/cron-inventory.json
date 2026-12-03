@@ -1,5 +1,5 @@
-# generated 2026-12-03T06:29:50Z
-# 82 jobs
+# generated 2026-12-03T06:34:05Z
+# 77 jobs
 {
   "04999fd7525c": {
     "enabled": true,
@@ -107,15 +107,6 @@
       "display": "every day 09:00",
       "expr": "0 9 * * *",
       "kind": "cron"
-    }
-  },
-  "1b681a5f1863": {
-    "enabled": false,
-    "name": "boundary-v9-terminal-watch",
-    "schedule": {
-      "display": "every 5m",
-      "kind": "interval",
-      "minutes": 5
     }
   },
   "2d2c05c0e6f6": {
@@ -359,15 +350,6 @@
       "display": "every 60m",
       "kind": "interval",
       "minutes": 60
-    }
-  },
-  "6efb35c775b8": {
-    "enabled": false,
-    "name": "pr33-merge-watch",
-    "schedule": {
-      "display": "every 10m",
-      "kind": "interval",
-      "minutes": 10
     }
   },
   "749de71df140": {
@@ -649,15 +631,6 @@
       "kind": "cron"
     }
   },
-  "e1f07c71d184": {
-    "enabled": false,
-    "name": "infra-pr34-merge-watcher",
-    "schedule": {
-      "display": "every 10m",
-      "kind": "interval",
-      "minutes": 10
-    }
-  },
   "e27a40be1634": {
     "enabled": true,
     "name": "autonomy-retention-active",
@@ -692,24 +665,6 @@
       "display": "25 6 * * *",
       "expr": "25 6 * * *",
       "kind": "cron"
-    }
-  },
-  "eadcf8bc6412": {
-    "enabled": false,
-    "name": "gateway-db-gc",
-    "schedule": {
-      "display": "every day at 06:10",
-      "expr": "10 6 * * *",
-      "kind": "cron"
-    }
-  },
-  "ee8385a26887": {
-    "enabled": false,
-    "name": "fold-family-soak-watch",
-    "schedule": {
-      "display": "every 360m",
-      "kind": "interval",
-      "minutes": 360
     }
   },
   "f56ce6c17354": {
