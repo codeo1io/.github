@@ -1,5 +1,5 @@
-# generated 2026-12-03T06:34:05Z
-# 77 jobs
+# generated 2026-12-03T08:40:18Z
+# 51 jobs
 {
   "04999fd7525c": {
     "enabled": true,
@@ -17,15 +17,6 @@
       "display": "every 30m",
       "kind": "interval",
       "minutes": 30
-    }
-  },
-  "0b90b83c3012": {
-    "enabled": false,
-    "name": "convergence-scoreboard",
-    "schedule": {
-      "display": "every day at 06:00",
-      "expr": "0 6 * * *",
-      "kind": "cron"
     }
   },
   "0e203084675e": {
@@ -91,40 +82,13 @@
       "kind": "cron"
     }
   },
-  "1898fcaf9387": {
-    "enabled": false,
-    "name": "dashboard-access-repair",
-    "schedule": {
-      "display": "0 0 1 1 *",
-      "expr": "0 0 1 1 *",
-      "kind": "cron"
-    }
-  },
   "189f2ac35fbc": {
-    "enabled": false,
+    "enabled": true,
     "name": "ci-health-digest",
     "schedule": {
       "display": "every day 09:00",
       "expr": "0 9 * * *",
       "kind": "cron"
-    }
-  },
-  "2d2c05c0e6f6": {
-    "enabled": false,
-    "name": "glmplus-safe-streaming-deploy",
-    "schedule": {
-      "display": "* * * * *",
-      "expr": "* * * * *",
-      "kind": "cron"
-    }
-  },
-  "2e96f6516e4f": {
-    "enabled": false,
-    "name": "owner-exclusive-mission-cutover-guard-20261117",
-    "schedule": {
-      "display": "every 2m",
-      "kind": "interval",
-      "minutes": 2
     }
   },
   "2fe402f35f63": {
@@ -134,15 +98,6 @@
       "display": "every 360m",
       "kind": "interval",
       "minutes": 360
-    }
-  },
-  "35978cccc04f": {
-    "enabled": false,
-    "name": "native-rails-campaign-executor",
-    "schedule": {
-      "display": "every 30m",
-      "kind": "interval",
-      "minutes": 30
     }
   },
   "3795ab1d970d": {
@@ -208,42 +163,6 @@
       "minutes": 30
     }
   },
-  "4b463135e90c": {
-    "enabled": false,
-    "name": "maestro-census-process-leak-repair",
-    "schedule": {
-      "display": "every 30m",
-      "kind": "interval",
-      "minutes": 30
-    }
-  },
-  "4c04943b5a50": {
-    "enabled": false,
-    "name": "glmplus-incremental-streaming-safe-deploy",
-    "schedule": {
-      "display": "* * * * *",
-      "expr": "* * * * *",
-      "kind": "cron"
-    }
-  },
-  "50c2d1411603": {
-    "enabled": false,
-    "name": "native-rails-campaign-heartbeat",
-    "schedule": {
-      "display": "every 30m",
-      "kind": "interval",
-      "minutes": 30
-    }
-  },
-  "52e4d96deaa8": {
-    "enabled": false,
-    "name": "spool-server-respawn-watchdog",
-    "schedule": {
-      "display": "every 15m",
-      "kind": "interval",
-      "minutes": 15
-    }
-  },
   "56d3e3a3bbee": {
     "enabled": true,
     "name": "skill-integrity-watchdog",
@@ -260,24 +179,6 @@
       "display": "every 30m",
       "kind": "interval",
       "minutes": 30
-    }
-  },
-  "588a07ae076e": {
-    "enabled": false,
-    "name": "fleet-health-watchdog",
-    "schedule": {
-      "display": "every 10m",
-      "kind": "interval",
-      "minutes": 10
-    }
-  },
-  "595f340b1636": {
-    "enabled": false,
-    "name": "autonomy-fork-maintenance",
-    "schedule": {
-      "display": "every 360m",
-      "kind": "interval",
-      "minutes": 360
     }
   },
   "596d302e78eb": {
@@ -299,30 +200,12 @@
     }
   },
   "602ec848e383": {
-    "enabled": false,
+    "enabled": true,
     "name": "infra-commit-boundary-watch-v2",
     "schedule": {
       "display": "every 20m",
       "kind": "interval",
       "minutes": 20
-    }
-  },
-  "63577dc18518": {
-    "enabled": false,
-    "name": "reland-r65-gatekeeper",
-    "schedule": {
-      "display": "every 20m",
-      "kind": "interval",
-      "minutes": 20
-    }
-  },
-  "64b9e8a6f7d0": {
-    "enabled": false,
-    "name": "kanban-fixture-debris-sentinel",
-    "schedule": {
-      "display": "every 5m",
-      "kind": "interval",
-      "minutes": 5
     }
   },
   "6c6307341e5a": {
@@ -379,15 +262,6 @@
       "minutes": 10
     }
   },
-  "9286b6b0a5db": {
-    "enabled": false,
-    "name": "perfect-operation status watcher",
-    "schedule": {
-      "display": "every 15m",
-      "kind": "interval",
-      "minutes": 15
-    }
-  },
   "97d5ecc738fa": {
     "enabled": true,
     "name": "autonomy-github-sync-active",
@@ -398,21 +272,12 @@
     }
   },
   "9817d7ce4a90": {
-    "enabled": false,
+    "enabled": true,
     "name": "post-migration-reliability-hardening",
     "schedule": {
       "display": "every 30m",
       "kind": "interval",
       "minutes": 30
-    }
-  },
-  "9acfb691823d": {
-    "enabled": false,
-    "name": "v1.8 stage promoter",
-    "schedule": {
-      "display": "every 15m",
-      "kind": "interval",
-      "minutes": 15
     }
   },
   "9b3768fd97f8": {
@@ -424,17 +289,8 @@
       "minutes": 360
     }
   },
-  "9ba9066e9d8d": {
-    "enabled": false,
-    "name": "v1.8 burn-in watcher",
-    "schedule": {
-      "display": "every 15m",
-      "kind": "interval",
-      "minutes": 15
-    }
-  },
   "a72aa4b99458": {
-    "enabled": false,
+    "enabled": true,
     "name": "subreddit-threads-watch",
     "schedule": {
       "display": "0 */2 * * *",
@@ -451,33 +307,6 @@
       "kind": "cron"
     }
   },
-  "af8a292d3f55": {
-    "enabled": false,
-    "name": "reland-r65-terminal-watch",
-    "schedule": {
-      "display": "every 15m",
-      "kind": "interval",
-      "minutes": 15
-    }
-  },
-  "afb7033250d3": {
-    "enabled": false,
-    "name": "pi-daemon reaper (fix-queue item 19)",
-    "schedule": {
-      "display": "every 30m",
-      "kind": "interval",
-      "minutes": 30
-    }
-  },
-  "b6ebb9c0f5cc": {
-    "enabled": false,
-    "name": "maestro-strategy-lane-watch",
-    "schedule": {
-      "display": "every 60m",
-      "kind": "interval",
-      "minutes": 60
-    }
-  },
   "b84e5adb7048": {
     "enabled": true,
     "name": "conductor-v2 B-04 soak observation (24h)",
@@ -488,7 +317,7 @@
     }
   },
   "bd9ac6752b9d": {
-    "enabled": false,
+    "enabled": true,
     "name": "discord-backfill-drain",
     "schedule": {
       "display": "every 30m",
@@ -497,21 +326,12 @@
     }
   },
   "c0240882d804": {
-    "enabled": false,
+    "enabled": true,
     "name": "infra-mandate-enforcer-v2",
     "schedule": {
       "display": "every 20m",
       "kind": "interval",
       "minutes": 20
-    }
-  },
-  "c2105c87f0b5": {
-    "enabled": false,
-    "name": "autonomy-fork-maintenance-active-superseded-c2105c87",
-    "schedule": {
-      "display": "every 360m",
-      "kind": "interval",
-      "minutes": 360
     }
   },
   "c811531dfe03": {
@@ -542,7 +362,7 @@
     }
   },
   "cd6ef4c02342": {
-    "enabled": false,
+    "enabled": true,
     "name": "vetted-proposals-digest",
     "schedule": {
       "display": "every 15m",
@@ -559,15 +379,6 @@
       "minutes": 5
     }
   },
-  "d1c3751fb37a": {
-    "enabled": false,
-    "name": "item125 spool-script keeper (retire after PR 274 deploys)",
-    "schedule": {
-      "display": "every 2m",
-      "kind": "interval",
-      "minutes": 2
-    }
-  },
   "d2f8251b93a9": {
     "enabled": true,
     "name": "ven-deletion-audit-watch",
@@ -577,26 +388,8 @@
       "minutes": 30
     }
   },
-  "d32ca255c740": {
-    "enabled": false,
-    "name": "conductor-track-watchdog",
-    "schedule": {
-      "display": "every 10m",
-      "kind": "interval",
-      "minutes": 10
-    }
-  },
-  "d422ec4b24b8": {
-    "enabled": false,
-    "name": "maintenance-health-monitor",
-    "schedule": {
-      "display": "every 60m",
-      "kind": "interval",
-      "minutes": 60
-    }
-  },
   "d4d88d7b54a0": {
-    "enabled": false,
+    "enabled": true,
     "name": "magic-hermes engine watchdog",
     "schedule": {
       "display": "every 30m",
@@ -607,15 +400,6 @@
   "d63b0ca24b6f": {
     "enabled": true,
     "name": "autonomy-green-pr-merger",
-    "schedule": {
-      "display": "every 10m",
-      "kind": "interval",
-      "minutes": 10
-    }
-  },
-  "dc44096b0059": {
-    "enabled": false,
-    "name": "fix-driver health watch (item 20)",
     "schedule": {
       "display": "every 10m",
       "kind": "interval",
@@ -641,21 +425,12 @@
     }
   },
   "e409464d74b4": {
-    "enabled": false,
+    "enabled": true,
     "name": "fix-queue work driver safe",
     "schedule": {
       "display": "every 30m",
       "kind": "interval",
       "minutes": 30
-    }
-  },
-  "e47992fb6de8": {
-    "enabled": false,
-    "name": "v1.8 stage-ladder completion watcher",
-    "schedule": {
-      "display": "every 20m",
-      "kind": "interval",
-      "minutes": 20
     }
   },
   "e586f06117eb": {
@@ -674,15 +449,6 @@
       "display": "every sunday at 02:45",
       "expr": "45 2 * * 0",
       "kind": "cron"
-    }
-  },
-  "f9dfdc52d91f": {
-    "enabled": false,
-    "name": "outcome-loop-monitor",
-    "schedule": {
-      "display": "every 10m",
-      "kind": "interval",
-      "minutes": 10
     }
   },
   "fefedca6eb1d": {
