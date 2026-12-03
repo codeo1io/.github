@@ -1,4 +1,4 @@
-# generated 2026-11-28T08:40:42Z
+# generated 2026-12-03T06:29:50Z
 ChadGPT
 agent
 agent-reach-harness-integration
@@ -20,3 +20,4 @@ stonks
 stonks-2
 systematic
 testing-framework-installer
+v2-delivery-canary

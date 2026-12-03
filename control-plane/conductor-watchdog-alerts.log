@@ -1267,3 +1267,189 @@
 2026-11-28T07:29:45Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
 2026-11-28T07:40:46Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
 2026-11-28T07:51:45Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T14:32:01Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=1 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-11-28T14:58:04Z release-promote-boundary: REGISTER-REPIN-REQUIRED: promoted 0b2146d55148d99d959bbef52bff7719aa7df40a but hermes-infra register /work/projects/hermes-infra/hosts/agent-runner/policy.json does not intend it for all conductor units — update intended_sha (infra PR from the promoter fire) or the next infra deploy convergence will roll the units back (item-101 war shape, fix-queue item 106)
+2026-11-28T15:32:00Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=3 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-11-28T15:46:01Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=4 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-11-28T16:48:03Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=8 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-11-28T17:16:40Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T17:27:36Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T17:49:25Z fix-driver-watch: driver fire HUNG/DEAD: heartbeat stale 160m (bound 150m) without end marker (last: progress 2026-11-28T15:09:05Z ITEM511-RERUN2-QUEUED-ATTEMPT2-UNITS-100PCT-RUFF-PASSED-CANCELLED-IN-INTEGRATION-STEP) — silence past the bound means the fire died OR is in a deep phase it forgot to heartbeat; DO NOT work the queue concurrently (item-417 data-loss class) — inspect the fire's session first, heartbeat progress if alive, end it if not
+2026-11-28T19:07:39Z deploy-checkout-sync: CHRONIC hermes-autonomy failed 3 consecutive passes (on fix/finalize-lock-retry-20261128 not main) — checkout stuck behind origin, needs eyes
+2026-11-28T19:18:01Z failed-unit-janitor: FAILED-UNIT hermes-tmp-cleanup.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-28T19:27:34Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T19:38:39Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T19:49:41Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T20:00:40Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T20:11:46Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T20:22:37Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T20:33:41Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T20:44:39Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T20:55:47Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T21:06:38Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T21:17:46Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T21:59:35Z conductor-auto-promote: queued superseded push run 46190212904 cancelled — tip run unstarved (item 497)
+2026-11-28T22:20:34Z conductor-auto-promote: queued push run 46190212904 still queued after cancel dispatch — manual look (item 497)
+2026-11-28T22:42:06Z gateway-drain-watchdog: systemctl --user restart hermes-gateway.service issued (class drain)
+2026-11-28T22:42:06Z gateway-drain-watchdog: gateway draining with no deferral activity for 2139745s (> 300s, no marker, stopper gone) — gateway unit restarted (bounded)
+2026-11-28T22:45:40Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T22:56:39Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-28T23:07:35Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-29T00:00:00Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=15 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-11-29T00:18:54Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-29T00:30:17Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-29T00:30:25Z conductor-auto-promote: queued superseded push run 46193901521 cancelled — tip run unstarved (item 497)
+2026-11-29T00:41:18Z fix-driver-watch: cron job e409464d74b4 last_status=error — driver/status machinery failing, needs eyes
+2026-11-29T00:51:13Z conductor-auto-promote: queued push run 46193901521 still queued after cancel dispatch — manual look (item 497)
+2026-11-29T01:16:06Z failed-unit-janitor: FAILED-UNIT hermes-conductor-outcome-sweep.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=signal) — a real defect, needs a human
+2026-11-29T01:16:06Z failed-unit-janitor: FAILED-UNIT maestro.service — foreign persistent unit (fragment=/home/agent/.config/systemd/user/maestro.service; active=failed sub=failed result=timeout) — a lane's declared unit file
+2026-11-29T01:26:05Z failed-unit-janitor: FAILED-UNIT maestro.service — foreign persistent unit (fragment=/home/agent/.config/systemd/user/maestro.service; active=failed sub=failed result=timeout) — a lane's declared unit file
+2026-11-29T01:44:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-live-canary-20261129.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T01:46:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-live-canary-20261129.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T01:46:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-live-canary-retry-20261129.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T03:30:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-live-canary-20261129.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T03:30:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-live-canary-retry-20261129.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T03:30:00Z failed-unit-janitor: FAILED-UNIT maestro.service — foreign persistent unit (fragment=/home/agent/.config/systemd/user/maestro.service; active=failed sub=failed result=timeout) — a lane's declared unit file
+2026-11-29T04:48:04Z failed-unit-janitor: FAILED-UNIT conductor-v2-live-canary-20261129.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T04:48:05Z failed-unit-janitor: FAILED-UNIT conductor-v2-live-canary-retry-20261129.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T04:56:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-live-canary-20261129.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T04:56:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-live-canary-retry-20261129.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T04:56:00Z failed-unit-janitor: FAILED-UNIT maestro.service — foreign persistent unit (fragment=/home/agent/.config/systemd/user/maestro.service; active=failed sub=failed result=timeout) — a lane's declared unit file
+2026-11-29T05:12:04Z failed-unit-janitor: FAILED-UNIT maestro.service — foreign persistent unit (fragment=/home/agent/.config/systemd/user/maestro.service; active=failed sub=failed result=exit-code) — a lane's declared unit file
+2026-11-29T05:47:09Z release-promote-boundary: REGISTER-REPIN-REQUIRED: promoted 85f0e77f07a0de278706dafb98336e2399a10f5a but hermes-infra register /work/projects/hermes-infra/hosts/agent-runner/policy.json does not intend it for all conductor units — update intended_sha (infra PR from the promoter fire) or the next infra deploy convergence will roll the units back (item-101 war shape, fix-queue item 106)
+2026-11-29T06:04:01Z failed-unit-janitor: FAILED-UNIT conductor-v2-register-repin.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T14:36:03Z failed-unit-janitor: FAILED-UNIT maestro.service — foreign persistent unit (fragment=/home/agent/.config/systemd/user/maestro.service; active=failed sub=failed result=timeout) — a lane's declared unit file
+2026-11-29T17:40:23Z conductor-auto-promote: queued superseded push run 46290574950 cancelled — tip run unstarved (item 497)
+2026-11-29T18:01:22Z conductor-auto-promote: queued push run 46290574950 still queued after cancel dispatch — manual look (item 497)
+2026-11-29T21:40:02Z failed-unit-janitor: FAILED-UNIT conductor-v2-migration-continue.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-29T22:54:13Z conductor-auto-promote: promote of 1a8e2f3 failed rc=1 — promoter log tail: Failed to restart conductor-delegate-spool.service: Unit conductor-delegate-spool.service is masked.
+2026-11-30T01:45:14Z deploy-checkout-sync: CHRONIC hermes-autonomy failed 3 consecutive passes (dirty worktree) — checkout stuck behind origin, needs eyes
+2026-11-30T04:10:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-o13-canary.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T05:54:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T06:16:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=signal) — a real defect, needs a human
+2026-11-30T06:16:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen2.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T06:16:00Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T08:00:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=signal) — a real defect, needs a human
+2026-11-30T08:00:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen2.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T08:00:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen3.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T08:00:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T08:16:01Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=signal) — a real defect, needs a human
+2026-11-30T08:16:01Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen2.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T08:16:01Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T08:36:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=signal) — a real defect, needs a human
+2026-11-30T08:36:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen2.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T08:36:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen3.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T08:36:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T08:38:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=signal) — a real defect, needs a human
+2026-11-30T08:38:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen2.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T08:38:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T09:28:07Z conductor-auto-promote: promote of 2c70d27 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-11-30T09:48:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=signal) — a real defect, needs a human
+2026-11-30T09:48:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen2.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T09:48:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer-frozen3.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T09:48:06Z failed-unit-janitor: FAILED-UNIT conductor-v2-owner-finish-transfer.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-11-30T21:43:01Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-11-30T22:03:53Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-11-30T22:24:53Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-11-30T22:45:53Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-11-30T23:06:53Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-11-30T23:27:53Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-11-30T23:48:53Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T00:09:16Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T00:30:16Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T00:51:14Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T01:12:16Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T01:33:15Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T01:54:14Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T02:15:14Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T02:36:15Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T02:57:15Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T03:18:14Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T03:39:14Z conductor-auto-promote: promote of 3e61fbd failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T04:00:17Z conductor-auto-promote: queued superseded push run 46570201258 cancelled — tip run unstarved (item 497)
+2026-12-01T04:18:00Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=1 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-12-01T04:21:16Z conductor-auto-promote: queued push run 46570201258 still queued after cancel dispatch — manual look (item 497)
+2026-12-01T04:46:06Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=3 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-12-01T05:02:00Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=4 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-12-01T05:24:16Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T05:45:15Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T06:02:00Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=8 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-12-01T06:13:17Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T06:34:22Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T06:55:15Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T07:16:14Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T07:37:15Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T07:58:14Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T08:02:00Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=16 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-12-01T08:19:15Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T08:40:14Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T09:01:15Z conductor-auto-promote: promote of f265d72 failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T10:04:15Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T10:25:15Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T10:45:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T11:06:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T11:27:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T11:48:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T12:02:06Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=32 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-12-01T12:09:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T12:30:46Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T12:51:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T13:12:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T13:33:46Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T13:54:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T14:15:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T14:36:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T14:57:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T15:18:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T15:39:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T16:00:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T16:21:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T16:42:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T17:03:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T17:24:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T17:45:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T18:06:46Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T18:27:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T18:30:06Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'fix/promoter-register-scope' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-01T18:48:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T19:09:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T19:14:48Z autonomy-deploy-sync: REFUSED dirty — dirty working tree — stranded operator WIP left untouched (/work/projects/hermes-autonomy; once per episode)
+2026-12-01T19:30:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T19:51:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T20:02:06Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=64 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-12-01T20:12:47Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T20:30:06Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'fix/x10-monotonic-time' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-01T20:33:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T20:54:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T21:15:46Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T21:30:06Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'fix/f05-image-size-assertion' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-01T21:36:46Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T21:57:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T22:18:49Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T22:20:47Z autonomy-deploy-sync: REFUSED diverged — HEAD is not an ancestor of origin/main (diverged or local-ahead) — refusing (/work/projects/hermes-autonomy; once per episode)
+2026-12-01T22:39:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T23:00:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T23:21:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-01T23:42:45Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-02T00:00:05Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=79 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-12-02T00:00:05Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'fix/f05-isolated-destination' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-02T00:03:47Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-02T00:24:47Z conductor-auto-promote: promote of 3edcdcf failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-02T00:30:06Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'fix/x10-monotonic-time' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-02T01:00:05Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'fix/promoter-register-scope' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-02T01:27:45Z conductor-auto-promote: push run 46780095848 for 210562f terminally failed; one failed-check rerun dispatched (item 493)
+2026-12-02T01:48:45Z conductor-auto-promote: promote of 210562f failed rc=5 — promoter log tail: PROMOTE REFUSED: retirement receipt and registered restart scope disagree
+2026-12-02T02:51:51Z release-promote-boundary: REGISTER-REPIN-REQUIRED: promoted 33f3e41c12d32e2ce05efb95ae381f81baf61f89 but hermes-infra register /work/projects/hermes-infra/hosts/agent-runner/policy.json does not intend it for all conductor units — update intended_sha (infra PR from the promoter fire) or the next infra deploy convergence will roll the units back (item-101 war shape, fix-queue item 106)
+2026-12-02T04:30:00Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'infra/capsup-dispatch-selflocate' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-02T06:00:01Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'test/capsup-bare-except-pin' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-02T06:00:56Z conductor-auto-promote: push run 46813006836 for 273f813 terminally failed; one failed-check rerun dispatched (item 493)
+2026-12-02T07:45:51Z release-promote-boundary: REGISTER-REPIN-REQUIRED: promoted 1bd70b65b89c557e2e9c48491c1da1ee1e49add3 but hermes-infra register /work/projects/hermes-infra/hosts/agent-runner/policy.json does not intend it for all conductor units — update intended_sha (infra PR from the promoter fire) or the next infra deploy convergence will roll the units back (item-101 war shape, fix-queue item 106)
+2026-12-02T12:02:06Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=128 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-12-02T15:30:06Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'cleanup/legacy-dead-code-20261202' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-02T15:54:46Z autonomy-deploy-sync: REFUSED dirty — dirty working tree — stranded operator WIP left untouched (/work/projects/hermes-autonomy; once per episode)
+2026-12-02T16:00:00Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'b05-ingress-threat-model-20261202' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-02T16:06:06Z failed-unit-janitor: FAILED-UNIT hermes-watchdog-sweep.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-12-02T16:30:02Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'cleanup/legacy-dead-code-20261202' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-02T18:00:00Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'b05-ingress-threat-model-20261202' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
+2026-12-03T00:00:06Z failed-unit-janitor: MARKER-ADMITTED set page — nrm-soak-tick.service codes=1 owner=hermes-gpt/native-rails-migration heals_in_hold=142 (producer-consented expected-fail rail; re-pages on membership/owner/codes change, heal-count band transitions, and once per 86400s hold window; dormant members age out silently)
+2026-12-03T02:14:46Z autonomy-deploy-sync: REFUSED diverged — HEAD is not an ancestor of origin/main (diverged or local-ahead) — refusing (/work/projects/hermes-autonomy; once per episode)
