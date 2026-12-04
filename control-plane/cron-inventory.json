@@ -1,5 +1,5 @@
-# generated 2026-12-03T08:40:18Z
-# 51 jobs
+# generated 2026-12-04T08:41:13Z
+# 50 jobs
 {
   "04999fd7525c": {
     "enabled": true,
@@ -305,15 +305,6 @@
       "display": "every day at 08:00",
       "expr": "0 8 * * *",
       "kind": "cron"
-    }
-  },
-  "b84e5adb7048": {
-    "enabled": true,
-    "name": "conductor-v2 B-04 soak observation (24h)",
-    "schedule": {
-      "display": "every 60m",
-      "kind": "interval",
-      "minutes": 60
     }
   },
   "bd9ac6752b9d": {
