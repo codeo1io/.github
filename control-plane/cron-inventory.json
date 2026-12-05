@@ -1,5 +1,5 @@
-# generated 2026-12-04T08:41:13Z
-# 50 jobs
+# generated 2026-12-05T17:30:57Z
+# 51 jobs
 {
   "04999fd7525c": {
     "enabled": true,
@@ -134,6 +134,15 @@
       "display": "every day at 04:30",
       "expr": "30 4 * * *",
       "kind": "cron"
+    }
+  },
+  "42c2d0212e27": {
+    "enabled": true,
+    "name": "tradegen-archive-watch",
+    "schedule": {
+      "display": "every 60m",
+      "kind": "interval",
+      "minutes": 60
     }
   },
   "469ed56c3815": {
