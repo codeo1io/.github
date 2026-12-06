@@ -1,4 +1,4 @@
-# generated 2026-12-05T17:30:57Z
+# generated 2026-12-06T08:40:35Z
 # 51 jobs
 {
   "04999fd7525c": {
@@ -209,7 +209,7 @@
     }
   },
   "602ec848e383": {
-    "enabled": true,
+    "enabled": false,
     "name": "infra-commit-boundary-watch-v2",
     "schedule": {
       "display": "every 20m",
@@ -425,7 +425,7 @@
     }
   },
   "e409464d74b4": {
-    "enabled": true,
+    "enabled": false,
     "name": "fix-queue work driver safe",
     "schedule": {
       "display": "every 30m",
