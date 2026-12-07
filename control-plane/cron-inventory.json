@@ -1,5 +1,5 @@
-# generated 2026-12-06T08:40:35Z
-# 51 jobs
+# generated 2026-12-07T08:40:31Z
+# 53 jobs
 {
   "04999fd7525c": {
     "enabled": true,
@@ -209,7 +209,7 @@
     }
   },
   "602ec848e383": {
-    "enabled": false,
+    "enabled": true,
     "name": "infra-commit-boundary-watch-v2",
     "schedule": {
       "display": "every 20m",
@@ -251,6 +251,15 @@
       "display": "every 5m",
       "kind": "interval",
       "minutes": 5
+    }
+  },
+  "7b04fb70edf9": {
+    "enabled": true,
+    "name": "connector-edge-pr-merge-shepherd",
+    "schedule": {
+      "display": "every 45m",
+      "kind": "interval",
+      "minutes": 45
     }
   },
   "87b92274d24d": {
@@ -425,7 +434,7 @@
     }
   },
   "e409464d74b4": {
-    "enabled": false,
+    "enabled": true,
     "name": "fix-queue work driver safe",
     "schedule": {
       "display": "every 30m",
@@ -449,6 +458,15 @@
       "display": "every sunday at 02:45",
       "expr": "45 2 * * 0",
       "kind": "cron"
+    }
+  },
+  "f721ebbf51fc": {
+    "enabled": true,
+    "name": "tradegen-deletion-completion-reporter",
+    "schedule": {
+      "display": "every 15m",
+      "kind": "interval",
+      "minutes": 15
     }
   },
   "fefedca6eb1d": {
