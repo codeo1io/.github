@@ -1484,3 +1484,5 @@
 2026-12-06T19:00:00Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'fix/consent-form-post-20261206' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
 2026-12-06T20:00:02Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'feat/edge-durable-oauth-state-20261206' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
 2026-12-07T01:36:02Z failed-unit-janitor: FAILED-UNIT hermes-watchdog-sweep.service — owned unit (hermes-/conductor- namespace; active=failed sub=failed result=exit-code) — a real defect, needs a human
+2026-12-07T12:48:14Z autonomy-deploy-sync: REFUSED dirty — dirty working tree — stranded operator WIP left untouched (/work/projects/hermes-autonomy; once per episode)
+2026-12-08T04:30:02Z conductor-watchdog[autonomy-prop_af3398202b85483d]: shared conductor checkout is on 'fix/monitor-check21-retire-item543' (not main) — NOT relaunching supervisors from it (item 58 v39 incident family); restore main or install the checkout guard
