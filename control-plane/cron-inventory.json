@@ -1,5 +1,5 @@
-# generated 2026-12-08T08:41:04Z
-# 53 jobs
+# generated 2026-12-09T08:49:13Z
+# 51 jobs
 {
   "04999fd7525c": {
     "enabled": true,
@@ -172,15 +172,6 @@
       "minutes": 30
     }
   },
-  "556863262a9c": {
-    "enabled": true,
-    "name": "connector-edge resultapi deploy shepherd",
-    "schedule": {
-      "display": "every 10m",
-      "kind": "interval",
-      "minutes": 10
-    }
-  },
   "56d3e3a3bbee": {
     "enabled": true,
     "name": "skill-integrity-watchdog",
@@ -260,15 +251,6 @@
       "display": "every 5m",
       "kind": "interval",
       "minutes": 5
-    }
-  },
-  "7b04fb70edf9": {
-    "enabled": false,
-    "name": "connector-edge-pr-merge-shepherd",
-    "schedule": {
-      "display": "every 45m",
-      "kind": "interval",
-      "minutes": 45
     }
   },
   "87b92274d24d": {
