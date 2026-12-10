@@ -1,5 +1,5 @@
-# generated 2026-12-09T08:49:13Z
-# 51 jobs
+# generated 2026-12-10T08:41:02Z
+# 53 jobs
 {
   "04999fd7525c": {
     "enabled": true,
@@ -98,6 +98,15 @@
       "display": "every 360m",
       "kind": "interval",
       "minutes": 360
+    }
+  },
+  "3231be7a916c": {
+    "enabled": true,
+    "name": "connector-edge-pr-land-shepherd-1210",
+    "schedule": {
+      "display": "every 15m",
+      "kind": "interval",
+      "minutes": 15
     }
   },
   "3795ab1d970d": {
@@ -458,6 +467,15 @@
       "display": "every 360m",
       "kind": "interval",
       "minutes": 360
+    }
+  },
+  "ffa75cd66561": {
+    "enabled": true,
+    "name": "connector-edge-mission-notify",
+    "schedule": {
+      "display": "every 15m",
+      "kind": "interval",
+      "minutes": 15
     }
   }
 }
