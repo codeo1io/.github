@@ -1,5 +1,5 @@
-# generated 2026-12-12T08:40:23Z
-# 52 jobs
+# generated 2026-12-13T08:40:59Z
+# 53 jobs
 {
   "04999fd7525c": {
     "enabled": true,
@@ -251,6 +251,15 @@
       "display": "every 5m",
       "kind": "interval",
       "minutes": 5
+    }
+  },
+  "87b5bfb962b6": {
+    "enabled": true,
+    "name": "f05-arc-keepalive",
+    "schedule": {
+      "display": "*/5 * * * *",
+      "expr": "*/5 * * * *",
+      "kind": "cron"
     }
   },
   "87b92274d24d": {
